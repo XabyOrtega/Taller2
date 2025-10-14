@@ -15,7 +15,7 @@ int main() {
                 printf("  Nota en Asignatura %d (0-10): ", j + 1);
                 scanf("%f", &notas[i][j]);
                 if (notas[i][j] < 0 || notas[i][j] > 10)
-                    printf("⚠️  Error: la nota debe estar entre 0 y 10.\n");
+                    printf("Error: la nota debe estar entre 0 y 10.\n");
             } while (notas[i][j] < 0 || notas[i][j] > 10);
         }
     }
